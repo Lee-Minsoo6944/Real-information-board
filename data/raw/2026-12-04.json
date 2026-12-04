@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-03T22:31:55.560Z",
+  "fetched_at": "2026-12-04T11:49:14.883Z",
   "request_url": "https://api.open-meteo.com/v1/forecast?latitude=36.3504&longitude=127.3845&current=temperature_2m&timezone=Asia%2FSeoul",
   "response": {
     "latitude": 36.35,
     "longitude": 127.375,
-    "generationtime_ms": 0.05161762237548828,
+    "generationtime_ms": 0.05042552947998047,
     "utc_offset_seconds": 32400,
     "timezone": "Asia/Seoul",
     "timezone_abbreviation": "GMT+9",
@@ -15,9 +15,9 @@
       "temperature_2m": "°C"
     },
     "current": {
-      "time": "2026-12-04T07:30",
+      "time": "2026-12-04T20:45",
       "interval": 900,
-      "temperature_2m": -0.8
+      "temperature_2m": 3.8
     }
   }
 }
