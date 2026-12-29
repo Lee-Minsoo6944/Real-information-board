@@ -1,17 +1,17 @@
 {
   "kospi": {
     "last_good": {
-      "value": 5140.87,
+      "value": 5238.44,
       "unit": "pt",
-      "prev_close": 5246.43,
-      "change": -105.56,
+      "prev_close": 5139.09,
+      "change": 99.35,
       "source_name": "Yahoo Finance (비공식 공개 시세)",
       "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?range=1d&interval=1d",
-      "source_time": "2026-12-28T06:13:20.000Z",
-      "fetched_at": "2026-12-28T06:33:29.415Z"
+      "source_time": "2026-12-29T06:32:50.000Z",
+      "fetched_at": "2026-12-29T07:07:32.995Z"
     },
     "last_attempt": {
-      "at": "2026-12-28T06:33:29.415Z",
+      "at": "2026-12-29T07:07:32.995Z",
       "outcome": "success",
       "error_code": "none",
       "detail": ""
