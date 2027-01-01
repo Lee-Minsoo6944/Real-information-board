@@ -1257,6 +1257,28 @@
         "record_date": "2026-12-31"
       },
       "raw_file": "data/raw/2026-12-31.json"
+    },
+    {
+      "record_id": "daejeon-temperature-2m-2027-01-01",
+      "signal_id": "daejeon-temperature-2m",
+      "record_date": "2027-01-01",
+      "normalized_value": -4.5,
+      "unit": "°C",
+      "first_fetched_at": "2027-01-01T04:19:30.789Z",
+      "last_fetched_at": "2027-01-01T04:19:30.789Z",
+      "success_count": 1,
+      "reading": {
+        "signal_id": "daejeon-temperature-2m",
+        "normalized_value": -4.5,
+        "unit": "°C",
+        "source_name": "Open-Meteo Forecast API",
+        "source_url": "https://api.open-meteo.com/v1/forecast?latitude=36.3504&longitude=127.3845&current=temperature_2m&timezone=Asia%2FSeoul",
+        "source_time": "2027-01-01T13:15:00+09:00",
+        "fetched_at": "2027-01-01T04:19:30.789Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2027-01-01"
+      },
+      "raw_file": "data/raw/2027-01-01.json"
     }
   ]
 }
